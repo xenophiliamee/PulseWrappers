@@ -104,7 +104,7 @@ Because it listens to `didChangeNotification`, a write made **anywhere** — ano
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/<you>/PulseWrappers.git", from: "1.0.0")
+    .package(url: "https://github.com/xenophiliamee/PulseWrappers.git", from: "1.0.0")
 ]
 ```
 
